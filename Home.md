@@ -14,3 +14,4 @@
 - add link to documentation to [README.md](https://github.com/bovi/mraa/blob/add-visionfive/README.md)
 - add documentation under [docs/visionfive.md](https://github.com/bovi/mraa/blob/add-visionfive/docs/visionfive.md)
 - create [src/riscv/riscv.c](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/riscv.c)
+- modify runtime [src/mraa.c](https://github.com/bovi/mraa/blob/add-visionfive/src/mraa.c)
