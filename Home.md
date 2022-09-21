@@ -15,3 +15,4 @@
 - modify runtime [src/mraa.c](https://github.com/bovi/mraa/blob/add-visionfive/src/mraa.c#L164)
 - modify runtime header [include/mraa_internal.h](https://github.com/bovi/mraa/blob/add-visionfive/include/mraa_internal.h#L70)
 - add rules to [src/CMakeLists.txt](https://github.com/bovi/mraa/blob/add-visionfive/src/CMakeLists.txt)
+- add [src/riscv/CMakeLists.txt](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/CMakeLists.txt)
