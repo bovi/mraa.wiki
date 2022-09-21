@@ -1,15 +1,11 @@
 # ToDos
 
-- create [include/riscv/starfive/visionfive.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/starfive/visionfive.h)
-- create [include/riscv/starfive/platform.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/starfive/platform.h)
-- create [include/riscv/starfive/platform_visionfive.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/starfive/platform_visionfive.h)
-- create [src/riscv/starfive/visionfive.c](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/starfive/visionfive.c)
-- create [src/riscv/starfive/platform.c](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/starfive/platform.c)
-- create [src/riscv/starfive/platform_visionfive.c](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/starfive/platform_visionfive.c)
 - add rules to [src/CMakeLists.txt](https://github.com/bovi/mraa/blob/add-visionfive/src/CMakeLists.txt)
 
 # In Progress
 
+- create [include/riscv/visionfive.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/visionfive.h)
+- create [src/riscv/visionfive.c](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/visionfive.c)
 
 # Done
 
