@@ -2,11 +2,11 @@
 
 # In Progress
 
-- create [include/riscv/visionfive.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/visionfive.h)
 - create [src/riscv/visionfive.c](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/visionfive.c)
 
 # Done
 
+- create [include/riscv/visionfive.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/visionfive.h)
 - add types to [api/mraa/types.h](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.h#L72)
 - add types to [api/mraa/types.hpp](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.hpp#L65)
 - add link to documentation to [README.md](https://github.com/bovi/mraa/blob/add-visionfive/README.md)
