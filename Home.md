@@ -9,10 +9,10 @@
 
 # Done
 
-- add types to [api/mraa/types.h](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.h)
-- add types to [api/mraa/types.hpp](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.hpp)
+- add types to [api/mraa/types.h](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.h#L72)
+- add types to [api/mraa/types.hpp](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.hpp#L65)
 - add link to documentation to [README.md](https://github.com/bovi/mraa/blob/add-visionfive/README.md)
-- add documentation under [docs/visionfive.md](https://github.com/bovi/mraa/blob/add-visionfive/docs/visionfive.md)
+- add documentation under [docs/visionfive.md](https://github.com/bovi/mraa/blob/add-visionfive/docs/visionfive.md#risc-v)
 - create [src/riscv/riscv.c](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/riscv.c)
 - modify runtime [src/mraa.c](https://github.com/bovi/mraa/blob/add-visionfive/src/mraa.c#L164)
 - modify runtime header [include/mraa_internal.h](https://github.com/bovi/mraa/blob/add-visionfive/include/mraa_internal.h#L70)
