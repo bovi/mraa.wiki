@@ -1,7 +1,5 @@
 # ToDos
 
-- add rules to [src/CMakeLists.txt](https://github.com/bovi/mraa/blob/add-visionfive/src/CMakeLists.txt)
-
 # In Progress
 
 - create [include/riscv/visionfive.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/visionfive.h)
@@ -16,3 +14,4 @@
 - create [src/riscv/riscv.c](https://github.com/bovi/mraa/blob/add-visionfive/src/riscv/riscv.c)
 - modify runtime [src/mraa.c](https://github.com/bovi/mraa/blob/add-visionfive/src/mraa.c#L164)
 - modify runtime header [include/mraa_internal.h](https://github.com/bovi/mraa/blob/add-visionfive/include/mraa_internal.h#L70)
+- add rules to [src/CMakeLists.txt](https://github.com/bovi/mraa/blob/add-visionfive/src/CMakeLists.txt)
