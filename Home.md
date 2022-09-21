@@ -16,5 +16,5 @@
 # Done
 
 - add types to [api/mraa/types.h](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.h)
-- add link to documentation to [README.md](../../blob/add-visionfive/README.md)
+- add link to documentation to [README.md](https://github.com/bovi/mraa/blob/add-visionfive/README.md)
 - add documentation under [docs/visionfive.md](https://github.com/bovi/mraa/blob/add-visionfive/docs/visionfive.md)
