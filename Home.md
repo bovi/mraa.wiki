@@ -10,5 +10,6 @@
 - create `src/riscv/starfive/platform_visionfive.c`
 - create `src/riscv/riscv.c`
 - add rules to `src/CMakeLists.txt`
-
+- add documentation under `docs/visionfive.md`
+- add link to documentation to `Readme.md`
 
