@@ -1,6 +1,5 @@
 # ToDos
 
-- add types to [api/mraa/types.hpp](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.hpp)
 - create [include/riscv/starfive/visionfive.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/starfive/visionfive.h)
 - create [include/riscv/starfive/platform.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/starfive/platform.h)
 - create [include/riscv/starfive/platform_visionfive.h](https://github.com/bovi/mraa/blob/add-visionfive/include/riscv/starfive/platform_visionfive.h)
@@ -16,5 +15,6 @@
 # Done
 
 - add types to [api/mraa/types.h](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.h)
+- add types to [api/mraa/types.hpp](https://github.com/bovi/mraa/blob/add-visionfive/api/mraa/types.hpp)
 - add link to documentation to [README.md](https://github.com/bovi/mraa/blob/add-visionfive/README.md)
 - add documentation under [docs/visionfive.md](https://github.com/bovi/mraa/blob/add-visionfive/docs/visionfive.md)
